@@ -108,6 +108,74 @@ button:hover {
   background-color: #3949ab;
 }
 
+.participants {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.participants-label {
+  margin-bottom: 8px;
+  color: #1a237e;
+}
+
+.participants-list {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+  color: #444;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.participant-email {
+  flex: 1;
+  min-width: 0;
+  word-break: break-all;
+}
+
+.participant-remove {
+  background-color: #f8d7da;
+  border: 1px solid #f5c2c7;
+  color: #c62828;
+  font-weight: 700;
+  border-radius: 999px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, transform 0.15s, color 0.2s;
+  box-shadow: 0 1px 2px rgba(182, 38, 46, 0.15);
+}
+
+.participant-remove:hover {
+  background-color: #f5c2c7;
+  color: #7f0000;
+  transform: translateY(-1px);
+}
+
+.participant-remove:focus-visible {
+  outline: 2px solid #c62828;
+  outline-offset: 2px;
+}
+
+.participants-none {
+  color: #666;
+  font-style: italic;
+  margin: 0;
+}
+
 .message {
   margin-top: 20px;
   padding: 10px;
